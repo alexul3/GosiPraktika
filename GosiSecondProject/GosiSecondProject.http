@@ -1,0 +1,6 @@
+@GosiSecondProject_HostAddress = http://localhost:5293
+
+GET {{GosiSecondProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
